@@ -1,0 +1,16 @@
+{
+  "codeConnect": {
+    "include": ["code-connect/react/**/*.figma.ts"],
+    "label": "React",
+    "language": "typescript",
+    "importPaths": {
+      "@material-3-ds/react": ["packages/react/src/index.ts"]
+    },
+    "paths": {
+      "@material-3-ds/react": ["packages/react/src"]
+    },
+    "documentUrlSubstitutions": {
+      "FIGMA_FILE": "https://www.figma.com/design/ZafHkexL0Zdnw1CqMnEt6v/Material-3-Design-Kit"
+    }
+  }
+}

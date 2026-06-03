@@ -1,0 +1,16 @@
+{
+  "codeConnect": {
+    "include": ["code-connect/swift/**/*.figma.ts"],
+    "label": "SwiftUI",
+    "language": "swift",
+    "importPaths": {
+      "Material3DS": ["packages/swift/Sources/Material3DS"]
+    },
+    "paths": {
+      "Material3DS": ["packages/swift/Sources/Material3DS"]
+    },
+    "documentUrlSubstitutions": {
+      "FIGMA_FILE": "https://www.figma.com/design/ZafHkexL0Zdnw1CqMnEt6v/Material-3-Design-Kit"
+    }
+  }
+}

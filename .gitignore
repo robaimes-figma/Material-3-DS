@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.swiftpm/
+.build/
+DerivedData/
+storybook-static/
+apps/storybook/storybook-static/
+code-connect/mappings-export.json
+code-connect/mappings-batch-*.json
+code-connect/publish-payload-*.json
+code-connect/ui-mappings-export.json
+code-connect/ui-publish-payload-*.json

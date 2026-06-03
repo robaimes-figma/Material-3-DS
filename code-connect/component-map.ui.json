@@ -1,0 +1,308 @@
+{
+  "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI",
+  "fileUrl": "https://www.figma.com/design/TUdw6UJbZ9AEwvLxBDOSdI/Material-3-Design-Kit-Code-Connect-UI",
+  "description": "Path-only Code Connect UI mappings (compare with CLI library ZafHkexL0Zdnw1CqMnEt6v)",
+  "mappingCount": 65,
+  "components": [
+    {
+      "figma": "Button",
+      "nodeId": "57994:2227",
+      "react": "Button",
+      "swift": "M3Button",
+      "buttonVariant": "filled",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Button - tonal",
+      "nodeId": "58651:11237",
+      "react": "Button",
+      "swift": "M3Button",
+      "buttonVariant": "tonal",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Button - outline",
+      "nodeId": "58650:10213",
+      "react": "Button",
+      "swift": "M3Button",
+      "buttonVariant": "outlined",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Button - elevated",
+      "nodeId": "58650:9294",
+      "react": "Button",
+      "swift": "M3Button",
+      "buttonVariant": "elevated",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Button - text",
+      "nodeId": "58650:8094",
+      "react": "Button",
+      "swift": "M3Button",
+      "buttonVariant": "text",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Toggle button",
+      "nodeId": "57994:2328",
+      "react": "ToggleButton",
+      "swift": "M3ToggleButton",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Icon button",
+      "nodeId": "57994:10081",
+      "react": "IconButton",
+      "swift": "M3IconButton",
+      "iconVariant": "standard",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Icon button togglable",
+      "nodeId": "57994:10368",
+      "react": "IconButton",
+      "swift": "M3IconButton",
+      "toggable": true,
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Segmented button",
+      "nodeId": "53923:36615",
+      "react": "SegmentedButton",
+      "swift": "M3SegmentedButton",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Split button",
+      "nodeId": "57994:15751",
+      "react": "SplitButton",
+      "swift": "M3SplitButton",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Standard button group",
+      "nodeId": "58424:8117",
+      "react": "ButtonGroup",
+      "swift": "M3ButtonGroup",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Text field",
+      "nodeId": "52798:24373",
+      "react": "TextField",
+      "swift": "M3TextField",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Checkboxes",
+      "nodeId": "51859:5628",
+      "react": "Checkbox",
+      "swift": "M3Checkbox",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Switch",
+      "nodeId": "54446:25289",
+      "react": "Switch",
+      "swift": "M3Switch",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Assistive chip",
+      "nodeId": "53923:28089",
+      "react": "Chip",
+      "swift": "M3Chip",
+      "chipVariant": "assist",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Filter chip",
+      "nodeId": "53923:28270",
+      "react": "Chip",
+      "swift": "M3Chip",
+      "chipVariant": "filter",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Input chip",
+      "nodeId": "53923:27888",
+      "react": "Chip",
+      "swift": "M3Chip",
+      "chipVariant": "input",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Suggestion chip",
+      "nodeId": "53923:28679",
+      "react": "Chip",
+      "swift": "M3Chip",
+      "chipVariant": "suggestion",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Stacked card",
+      "nodeId": "52346:27573",
+      "react": "Card",
+      "swift": "M3Card",
+      "cardLayout": "vertical",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Horizontal card",
+      "nodeId": "52350:27876",
+      "react": "Card",
+      "swift": "M3Card",
+      "cardLayout": "horizontal",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "List",
+      "nodeId": "59106:13028",
+      "react": "List",
+      "swift": "M3List",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "List item",
+      "nodeId": "59106:13183",
+      "react": "ListItem",
+      "swift": "M3ListItem",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "List item - Accordion",
+      "nodeId": "59106:13316",
+      "react": "Accordion",
+      "swift": "M3Accordion",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Menu",
+      "nodeId": "58966:3975",
+      "react": "Menu",
+      "swift": "M3Menu",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Tabs",
+      "nodeId": "54563:40023",
+      "react": "Tabs",
+      "swift": "M3Tabs",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "FAB",
+      "nodeId": "57998:43426",
+      "react": "Fab",
+      "swift": "M3Fab",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "FAB menu",
+      "nodeId": "57998:42986",
+      "react": "FabMenu",
+      "swift": "M3FabMenu",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Badges",
+      "nodeId": "51592:4768",
+      "react": "Badge",
+      "swift": "M3Badge",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Basic dialog",
+      "nodeId": "50723:10929",
+      "react": "Dialog",
+      "swift": "M3Dialog",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "List dialog",
+      "nodeId": "52112:28937",
+      "react": "ListDialog",
+      "swift": "M3ListDialog",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Snackbar",
+      "nodeId": "53977:33575",
+      "react": "Snackbar",
+      "swift": "M3Snackbar",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Plain Tooltip",
+      "nodeId": "54061:33881",
+      "react": "Tooltip",
+      "swift": "M3Tooltip",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "App bar",
+      "nodeId": "58114:20565",
+      "react": "TopAppBar",
+      "swift": "M3TopAppBar",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Navigation Rail: Expanded",
+      "nodeId": "58016:36879",
+      "react": "NavigationRail",
+      "swift": "M3NavigationRail",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Navigation Drawer",
+      "nodeId": "51593:5827",
+      "react": "NavigationDrawer",
+      "swift": "M3NavigationDrawer",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Toolbar",
+      "nodeId": "58467:8206",
+      "react": "Toolbar",
+      "swift": "M3Toolbar",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Search bar",
+      "nodeId": "52977:33813",
+      "react": "SearchBar",
+      "swift": "M3SearchBar",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Bottom sheet",
+      "nodeId": "51827:5859",
+      "react": "BottomSheet",
+      "swift": "M3BottomSheet",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Side Sheet",
+      "nodeId": "53198:27851",
+      "react": "SideSheet",
+      "swift": "M3SideSheet",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Standard slider",
+      "nodeId": "58008:10356",
+      "react": "Slider",
+      "swift": "M3Slider",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    },
+    {
+      "figma": "Carousel",
+      "nodeId": "53912:27480",
+      "react": "Carousel",
+      "swift": "M3Carousel",
+      "fileKey": "TUdw6UJbZ9AEwvLxBDOSdI"
+    }
+  ]
+}

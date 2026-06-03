@@ -1,0 +1,50 @@
+[
+  {
+    "nodeId": "57994:2227",
+    "componentName": "Button",
+    "source": "packages/react/src/components/Button/Button.tsx",
+    "label": "React",
+    "template": "import figma from 'figma';\n\nconst instance = figma.selectedInstance;\nconst label = instance.getString('Label text');\nconst size = instance.getEnum('Size', {\n  XSmall: 'xSmall', Small: 'small', Medium: 'medium', Large: 'large', XLarge: 'xLarge',\n});\nconst shape = instance.getEnum('Type', { Round: 'round', Square: 'square' });\nconst state = instance.getEnum('State', {\n  Enabled: 'enabled', Hovered: 'hovered', Focused: 'focused', Pressed: 'pressed', Disabled: 'disabled',\n});\nconst disabled = state === 'disabled';\nconst showIcon = instance.getBoolean('Show icon');\nconst icon = showIcon ? instance.getInstanceSwap('Icon') : null;\nlet iconCode;\nif (icon && icon.type === 'INSTANCE') iconCode = icon.executeTemplate().example;\n\nexport default {\n  example: figma.code`\n    <Button variant=\"filled\" size=\"${size}\" shape=\"${shape}\" ${disabled ? 'disabled' : ''}${iconCode ? figma.code` leadingIcon={${iconCode}}` : ''}>\n      ${label}\n    </Button>\n  `,\n  imports: ['import { Button } from \"@material-3-ds/react\"'],\n  id: 'm3-button-filled',\n  metadata: { nestable: true },\n};",
+    "templateDataJson": "{\"isParserless\":true,\"nestable\":true,\"imports\":[\"import { Button } from \\\"@material-3-ds/react\\\"\"]}"
+  },
+  {
+    "nodeId": "58651:11237",
+    "componentName": "Button",
+    "source": "packages/react/src/components/Button/Button.tsx",
+    "label": "React",
+    "template": "import figma from 'figma';\n\nconst instance = figma.selectedInstance;\nconst label = instance.getString('Label text');\nconst size = instance.getEnum('Size', {\n  XSmall: 'xSmall', Small: 'small', Medium: 'medium', Large: 'large', XLarge: 'xLarge',\n});\nconst shape = instance.getEnum('Type', { Round: 'round', Square: 'square' });\nconst state = instance.getEnum('State', {\n  Enabled: 'enabled', Hovered: 'hovered', Focused: 'focused', Pressed: 'pressed', Disabled: 'disabled',\n});\nconst disabled = state === 'disabled';\nconst showIcon = instance.getBoolean('Show icon');\nconst icon = showIcon ? instance.getInstanceSwap('Icon') : null;\nlet iconCode;\nif (icon && icon.type === 'INSTANCE') iconCode = icon.executeTemplate().example;\n\nexport default {\n  example: figma.code`\n    <Button variant=\"tonal\" size=\"${size}\" shape=\"${shape}\" ${disabled ? 'disabled' : ''}${iconCode ? figma.code` leadingIcon={${iconCode}}` : ''}>\n      ${label}\n    </Button>\n  `,\n  imports: ['import { Button } from \"@material-3-ds/react\"'],\n  id: 'm3-button-tonal',\n  metadata: { nestable: true },\n};",
+    "templateDataJson": "{\"isParserless\":true,\"nestable\":true,\"imports\":[\"import { Button } from \\\"@material-3-ds/react\\\"\"]}"
+  },
+  {
+    "nodeId": "58650:10213",
+    "componentName": "Button",
+    "source": "packages/react/src/components/Button/Button.tsx",
+    "label": "React",
+    "template": "import figma from 'figma';\n\nconst instance = figma.selectedInstance;\nconst label = instance.getString('Label text');\nconst size = instance.getEnum('Size', {\n  XSmall: 'xSmall', Small: 'small', Medium: 'medium', Large: 'large', XLarge: 'xLarge',\n});\nconst shape = instance.getEnum('Type', { Round: 'round', Square: 'square' });\nconst state = instance.getEnum('State', {\n  Enabled: 'enabled', Hovered: 'hovered', Focused: 'focused', Pressed: 'pressed', Disabled: 'disabled',\n});\nconst disabled = state === 'disabled';\nconst showIcon = instance.getBoolean('Show icon');\nconst icon = showIcon ? instance.getInstanceSwap('Icon') : null;\nlet iconCode;\nif (icon && icon.type === 'INSTANCE') iconCode = icon.executeTemplate().example;\n\nexport default {\n  example: figma.code`\n    <Button variant=\"outlined\" size=\"${size}\" shape=\"${shape}\" ${disabled ? 'disabled' : ''}${iconCode ? figma.code` leadingIcon={${iconCode}}` : ''}>\n      ${label}\n    </Button>\n  `,\n  imports: ['import { Button } from \"@material-3-ds/react\"'],\n  id: 'm3-button-outlined',\n  metadata: { nestable: true },\n};",
+    "templateDataJson": "{\"isParserless\":true,\"nestable\":true,\"imports\":[\"import { Button } from \\\"@material-3-ds/react\\\"\"]}"
+  },
+  {
+    "nodeId": "58650:9294",
+    "componentName": "Button",
+    "source": "packages/react/src/components/Button/Button.tsx",
+    "label": "React",
+    "template": "import figma from 'figma';\n\nconst instance = figma.selectedInstance;\nconst label = instance.getString('Label text');\nconst size = instance.getEnum('Size', {\n  XSmall: 'xSmall', Small: 'small', Medium: 'medium', Large: 'large', XLarge: 'xLarge',\n});\nconst shape = instance.getEnum('Type', { Round: 'round', Square: 'square' });\nconst state = instance.getEnum('State', {\n  Enabled: 'enabled', Hovered: 'hovered', Focused: 'focused', Pressed: 'pressed', Disabled: 'disabled',\n});\nconst disabled = state === 'disabled';\nconst showIcon = instance.getBoolean('Show icon');\nconst icon = showIcon ? instance.getInstanceSwap('Icon') : null;\nlet iconCode;\nif (icon && icon.type === 'INSTANCE') iconCode = icon.executeTemplate().example;\n\nexport default {\n  example: figma.code`\n    <Button variant=\"elevated\" size=\"${size}\" shape=\"${shape}\" ${disabled ? 'disabled' : ''}${iconCode ? figma.code` leadingIcon={${iconCode}}` : ''}>\n      ${label}\n    </Button>\n  `,\n  imports: ['import { Button } from \"@material-3-ds/react\"'],\n  id: 'm3-button-elevated',\n  metadata: { nestable: true },\n};",
+    "templateDataJson": "{\"isParserless\":true,\"nestable\":true,\"imports\":[\"import { Button } from \\\"@material-3-ds/react\\\"\"]}"
+  },
+  {
+    "nodeId": "58650:8094",
+    "componentName": "Button",
+    "source": "packages/react/src/components/Button/Button.tsx",
+    "label": "React",
+    "template": "import figma from 'figma';\n\nconst instance = figma.selectedInstance;\nconst label = instance.getString('Label text');\nconst size = instance.getEnum('Size', {\n  XSmall: 'xSmall', Small: 'small', Medium: 'medium', Large: 'large', XLarge: 'xLarge',\n});\nconst shape = instance.getEnum('Type', { Round: 'round', Square: 'square' });\nconst state = instance.getEnum('State', {\n  Enabled: 'enabled', Hovered: 'hovered', Focused: 'focused', Pressed: 'pressed', Disabled: 'disabled',\n});\nconst disabled = state === 'disabled';\nconst showIcon = instance.getBoolean('Show icon');\nconst icon = showIcon ? instance.getInstanceSwap('Icon') : null;\nlet iconCode;\nif (icon && icon.type === 'INSTANCE') iconCode = icon.executeTemplate().example;\n\nexport default {\n  example: figma.code`\n    <Button variant=\"text\" size=\"${size}\" shape=\"${shape}\" ${disabled ? 'disabled' : ''}${iconCode ? figma.code` leadingIcon={${iconCode}}` : ''}>\n      ${label}\n    </Button>\n  `,\n  imports: ['import { Button } from \"@material-3-ds/react\"'],\n  id: 'm3-button-text',\n  metadata: { nestable: true },\n};",
+    "templateDataJson": "{\"isParserless\":true,\"nestable\":true,\"imports\":[\"import { Button } from \\\"@material-3-ds/react\\\"\"]}"
+  },
+  {
+    "nodeId": "57994:2227",
+    "componentName": "M3Button",
+    "source": "packages/swift/Sources/Material3DS/Components/M3Button.swift",
+    "label": "SwiftUI",
+    "template": "import figma from 'figma';\n\nconst instance = figma.selectedInstance;\nconst label = instance.getString('Label text');\nconst size = instance.getEnum('Size', {\n  XSmall: 'xSmall', Small: 'small', Medium: 'medium', Large: 'large', XLarge: 'xLarge',\n});\nconst shape = instance.getEnum('Type', { Round: 'round', Square: 'square' });\nconst state = instance.getEnum('State', {\n  Enabled: 'enabled', Hovered: 'hovered', Focused: 'focused', Pressed: 'pressed', Disabled: 'disabled',\n});\nconst disabled = state === 'disabled';\n\nexport default {\n  example: figma.swift`\n    M3Button(\"${label}\", variant: .filled, size: .${size}, shapeStyle: .${shape}, isEnabled: ${!disabled}) {\n    }\n  `,\n  imports: ['import Material3DS'],\n  id: 'm3-button-filled-swift',\n  metadata: { nestable: true },\n};",
+    "templateDataJson": "{\"isParserless\":true,\"nestable\":true,\"imports\":[\"import Material3DS\",\"import SwiftUI\"]}"
+  }
+]
